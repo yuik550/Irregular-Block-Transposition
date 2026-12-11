@@ -1,0 +1,31 @@
+$ choose 3
+IRREGULAR BLOCK TRANSPOSITION CIPHER
+-----------------------------------
+1) Encrypt
+2) Decrypt
+3) Run tests
+Choose 1, 2 or 3: PASS - Normal text -> 'EHLWOOL LRD'
+PASS - Spaces -> 'EMEE  TMTAP5  M'
+PASS - Special characters -> 'iH,atm e !22#0.6'
+PASS - Short text / incomplete final block -> 'BAC'
+PASS - Unicode characters -> 'رمحPاyب ht😊no '
+PASS - Invalid permutation rejected -> 'ValueError raised'
+PASS - Invalid block size rejected -> 'ValueError raised'
+
+$ encrypt HELLO WORLD
+IRREGULAR BLOCK TRANSPOSITION CIPHER
+-----------------------------------
+1) Encrypt
+2) Decrypt
+3) Run tests
+Choose 1, 2 or 3: Enter the message: Permutation (Enter = 3,1,4,0,2): Block pattern (Enter = 3,5,2,4): Input : HELLO WORLD
+Output: EHLWOOL LRD
+Recovered: HELLO WORLD
+
+$ invalid key
+IRREGULAR BLOCK TRANSPOSITION CIPHER
+-----------------------------------
+1) Encrypt
+2) Decrypt
+3) Run tests
+Choose 1, 2 or 3: Enter the message: Permutation (Enter = 3,1,4,0,2): Block pattern (Enter = 3,5,2,4): Input error: Permutation must contain every integer from 0 to 2 exactly once.
